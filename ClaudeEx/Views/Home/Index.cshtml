@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+
+<div class="container py-5">
+    <div class="row align-items-center min-vh-75">
+
+        <div class="col-lg-6">
+            <span class="badge bg-primary mb-3">
+                Sistema Corporativo
+            </span>
+
+            <h1 class="display-4 fw-bold mb-4">
+                Gestão de Funcionários
+            </h1>
+
+            <p class="lead text-muted mb-4">
+                Plataforma desenvolvida em ASP.NET Core MVC para gerenciamento
+                de colaboradores, permitindo consulta de funcionários ativos,
+                análise salarial e classificação profissional de forma simples
+                e organizada.
+            </p>
+
+            <div class="d-flex gap-3">
+                <a asp-controller="Funcionarios"
+                       asp-action="Index"
+                       style="border-radius: 50px"
+                       class="btn btn-primary btn-lg btnVoltar">
+                    <i class="bi bi-people-fill"></i>
+                    Acessar Sistema
+                </a>
+            
+            </div>
+        </div>
+
+        <div class="col-lg-6 text-center">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                 class="img-fluid"
+                 style="max-height: 450px; border-radius: 10px"
+                 alt="Gestão de Funcionários">
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,41 @@
+﻿using ClaudeEx.Models;
+using Microsoft.AspNetCore.Mvc;
+using System.Collections.Generic;
+using System.Linq;
+
+namespace ClaudeEx.Controllers
+{
+    public class FilmeController : Controller
+    {
+        public IActionResult Index()
+        {
+           List<Filme> filmes = new List<Filme>();
+           filmes.Add(new Filme { ID = 1, Titulo = "Annabelle", Genero = "Terror", Nota = 7.8m});
+           filmes.Add(new Filme { ID = 2, Titulo = "Gente Grande", Genero = "Comédia", Nota = 8.3m });
+           filmes.Add(new Filme { ID = 3, Titulo = "Avatar", Genero = "Ficção", Nota = 9.2m });
+           filmes.Add(new Filme { ID = 4, Titulo = "Coringa", Genero = "Ação", Nota = 5.4m });
+           filmes.Add(new Filme { ID = 5, Titulo = "Carros", Genero = "Corrida", Nota = 10 });
+
+           ViewBag.Titulo = "Minha videoteca";
+           TempData["Mensagem"] = "Bem vindo à videoteca!";
+           
+
+           return View(filmes);
+        }
+
+        public IActionResult MelhoresFilmes()
+        {
+
+            List<Filme> filmes = new List<Filme>();
+            filmes.Add(new Filme { ID = 1, Titulo = "Annabelle", Genero = "Terror", Nota = 8 });
+            filmes.Add(new Filme { ID = 2, Titulo = "Gente Grande", Genero = "Comédia", Nota = 8.3m });
+            filmes.Add(new Filme { ID = 3, Titulo = "Avatar", Genero = "Ficção", Nota = 9.2m });
+            filmes.Add(new Filme { ID = 4, Titulo = "Coringa", Genero = "Ação", Nota = 5.4m });
+            filmes.Add(new Filme { ID = 5, Titulo = "Carros", Genero = "Corrida", Nota = 10 });
+
+            var melhoresFilmes = filmes.Where(filme => filme.Nota >= 8);
+
+            return View(melhoresFilmes);
+        }
+    }
+}

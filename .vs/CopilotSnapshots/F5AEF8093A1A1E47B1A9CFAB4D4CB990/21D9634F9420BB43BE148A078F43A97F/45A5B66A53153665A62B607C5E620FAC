@@ -1,0 +1,75 @@
+﻿html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+    
+    background: #f4f7fa;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+/* Index.cshtml - Funcionarios */
+
+.btnVoltar {
+    transition: transform 0.3s ease;
+}
+
+.btnVoltar:hover {
+    transform: translateY(-4px);
+}
+
+.navbar-custom {
+    box-shadow: 0 4px 15px rgba(0,0,0,.15);
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    letter-spacing: .5px;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255,255,255,.85) !important;
+    font-weight: 500;
+    margin-left: 10px;
+    padding: 8px 15px !important;
+    border-radius: 8px;
+    transition: all .3s ease;
+}
+
+    .navbar-nav .nav-link:hover {
+        color: white !important;
+        transform: translateY(-2px);
+    }
+
+.navbar-brand i,
+.nav-link i {
+    margin-right: 6px;
+}
+
+.preench-footer {
+    padding: 20px
+}

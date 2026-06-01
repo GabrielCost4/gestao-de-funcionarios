@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|c:\\users\\gabriel\\onedrive\\documentos\\claudeex\\claudeex\\views\\funcionarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|solutionrelative:claudeex\\views\\funcionarios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|c:\\users\\gabriel\\onedrive\\documentos\\claudeex\\claudeex\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|solutionrelative:claudeex\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|c:\\users\\gabriel\\onedrive\\documentos\\claudeex\\claudeex\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|solutionrelative:claudeex\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|c:\\users\\gabriel\\onedrive\\documentos\\claudeex\\claudeex\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|solutionrelative:claudeex\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|c:\\users\\gabriel\\onedrive\\documentos\\claudeex\\claudeex\\controllers\\funcionarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|solutionrelative:claudeex\\controllers\\funcionarioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|c:\\users\\gabriel\\onedrive\\documentos\\claudeex\\claudeex\\views\\funcionarios\\melhoressalarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F13EB02-A605-F61E-ED69-46C64F9A58F2}|ClaudeEx\\ClaudeEx.csproj|solutionrelative:claudeex\\views\\funcionarios\\melhoressalarios.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClaudeEx\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ClaudeEx\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-01T01:38:54.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ClaudeEx\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ClaudeEx\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAvwEIAAACNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T20:50:20.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MelhoresSalarios.cshtml",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Funcionarios\\MelhoresSalarios.cshtml",
+              "RelativeDocumentMoniker": "ClaudeEx\\Views\\Funcionarios\\MelhoresSalarios.cshtml",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Funcionarios\\MelhoresSalarios.cshtml",
+              "RelativeToolTip": "ClaudeEx\\Views\\Funcionarios\\MelhoresSalarios.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T20:45:31.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Funcionarios\\Index.cshtml",
+              "RelativeDocumentMoniker": "ClaudeEx\\Views\\Funcionarios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Views\\Funcionarios\\Index.cshtml",
+              "RelativeToolTip": "ClaudeEx\\Views\\Funcionarios\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T20:40:52.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FuncionariosController.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Controllers\\FuncionariosController.cs",
+              "RelativeDocumentMoniker": "ClaudeEx\\Controllers\\FuncionariosController.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\Controllers\\FuncionariosController.cs",
+              "RelativeToolTip": "ClaudeEx\\Controllers\\FuncionariosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T20:03:31.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ClaudeEx\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\ClaudeEx\\ClaudeEx\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "ClaudeEx\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAMwFEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-31T22:39:27.137Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
